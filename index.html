@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Movie Explorer</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="box" id="loginBox">
+  <h2>🎬 Movie Explorer</h2>
+  <p class="subtitle">Login to continue</p>
+  <input type="text" id="user" placeholder="Username">
+  <input type="password" id="pass" placeholder="Password">
+  <button onclick="login()">Login</button>
+  <p id="msg"></p>
+</div>
+
+<div class="box" id="searchBox" style="display:none;">
+  <h2>🔍 Search Movie</h2>
+  <input type="text" id="movie" placeholder="Enter movie name">
+  <button onclick="searchMovie()">Search</button>
+  <div id="result"></div>
+</div>
+
+<script src="app.js"></script>
+</body>
+</html>
